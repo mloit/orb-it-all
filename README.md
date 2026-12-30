@@ -14,7 +14,8 @@ Keep Checking back here, as we're just getting started!
 
 ---
 
-Want to support my efforts? Feel free to [Buy me a Coffee][support]
+Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
 
 
+[support-logo]: https://img.shields.io/badge/buy_me_a_coffee-canadianavenger-brown?logo=buymeacoffee&logoColor=white
 [support]: https://buymeacoffee.com/canadianavenger
